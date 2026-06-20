@@ -1,0 +1,43 @@
+body{
+
+    background:#121212;
+
+    color:white;
+
+}
+
+.card{
+
+    border:none;
+
+    border-radius:15px;
+
+    transition:0.3s;
+
+}
+
+.card:hover{
+
+    transform:scale(1.03);
+
+}
+
+h1{
+
+    font-weight:bold;
+
+}
+
+table{
+
+    border-radius:10px;
+
+    overflow:hidden;
+
+}
+
+.container{
+
+    margin-bottom:50px;
+
+}
